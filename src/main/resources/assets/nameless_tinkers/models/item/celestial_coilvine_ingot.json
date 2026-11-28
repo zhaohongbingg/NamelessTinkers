@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "nameless_tinkers:item/celestial_coilvine_ingot",
+    "layer1": "nameless_tinkers:item/ingot_highlight"
+  }
+}

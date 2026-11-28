@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:casting_table",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "lilac_boss"
+    }
+  ],
+  "cast": {
+    "tag": "tconstruct:casts/multi_use/ingot"
+  },
+  "cooling_time": 72,
+  "fluid": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_flower"
+  },
+  "result": "lilac_boss:flower_ingot"
+}

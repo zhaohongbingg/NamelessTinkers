@@ -1,0 +1,23 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:guts"
+      }
+    ],
+    "tconstruct:melee_harvest": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:mossy_spike"
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:mossy_spike",
+        "level": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:holy_warrior"
+      },
+      {
+        "level": 1,
+        "name": "nameless_tinkers:kin_bond"
+      }
+    ],
+    "tconstruct:melee_harvest": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:moon_cleave"
+      },
+      {
+        "level": 1,
+        "name": "nameless_tinkers:kin_bond"
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:moon_cleave",
+        "level": 1
+      }
+    ]
+  }
+}

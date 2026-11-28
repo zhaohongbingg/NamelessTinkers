@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "nameless_tinkers:item/magicka_scale_ingot",
+    "layer1": "nameless_tinkers:item/ingot_highlight"
+  }
+}

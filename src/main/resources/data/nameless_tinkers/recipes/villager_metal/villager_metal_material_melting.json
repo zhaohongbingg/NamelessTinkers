@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "nameless_tinkers:villager_metal",
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_villager_metal"
+  },
+  "temperature": 1200
+}

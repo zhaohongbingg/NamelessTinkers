@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "nameless_tinkers:meror",
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_meror"
+  },
+  "temperature": 1400
+}

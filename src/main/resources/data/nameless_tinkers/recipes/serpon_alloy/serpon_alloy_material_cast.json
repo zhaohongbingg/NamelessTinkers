@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_serpon_alloy"
+  },
+  "output": "nameless_tinkers:serpon_alloy",
+  "temperature": 1350
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "nameless_tinkers:item/fire_apostle_nugget",
+    "layer1": "nameless_tinkers:item/nugget_highlight"
+  }
+}

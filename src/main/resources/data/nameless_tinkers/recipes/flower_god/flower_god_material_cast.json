@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_fluid",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "lilac_boss"
+    }
+  ],
+  "fluid": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_flower_god"
+  },
+  "output": "nameless_tinkers:flower_god",
+  "temperature": 1500
+}

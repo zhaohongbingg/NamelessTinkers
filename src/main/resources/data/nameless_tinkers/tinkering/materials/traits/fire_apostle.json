@@ -1,0 +1,23 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "name": "nameless_tinkers:fire_apostle_armor",
+        "level": 1
+      }
+    ],
+    "tconstruct:melee_harvest": [
+      {
+        "name": "nameless_tinkers:serpon_alloy_melee",
+        "level": 1
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:serpon_alloy_melee",
+        "level": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/refine_meror_metal"
+  },
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_refine_meror"
+  },
+  "temperature": 1500,
+  "time": 72
+}

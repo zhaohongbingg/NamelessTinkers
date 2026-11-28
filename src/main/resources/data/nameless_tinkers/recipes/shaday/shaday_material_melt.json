@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "nameless_tinkers:shaday",
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_shaday"
+  },
+  "temperature": 1500,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "aether_dragon"
+    }
+  ]
+}

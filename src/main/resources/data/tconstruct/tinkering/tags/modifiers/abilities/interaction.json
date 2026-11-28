@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "nameless_tinkers:seawave_trident",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:drought_wildfire_shield",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:ancient_anima",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:blazing_eye",
+      "required": false
+    }
+  ]
+}

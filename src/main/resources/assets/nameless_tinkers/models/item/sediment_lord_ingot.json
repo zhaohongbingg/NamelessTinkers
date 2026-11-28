@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "nameless_tinkers:item/sediment_lord_ingot",
+    "layer1": "nameless_tinkers:item/ingot_highlight"
+  }
+}

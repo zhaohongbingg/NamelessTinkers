@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "nameless_tinkers:block/ancient_second_rounder_block"
+  }
+}

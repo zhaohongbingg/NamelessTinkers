@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "nameless_tinkers:magicka_scale_ingot",
+  "ingredients": [
+    {
+      "item": "nameless_tinkers:magicka_scale_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "nameless_tinkers:magicka_scale_ingot"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

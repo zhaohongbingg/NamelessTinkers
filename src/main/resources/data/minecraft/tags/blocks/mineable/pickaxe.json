@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nameless_tinkers:ancient_second_rounder_block",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:fire_apostle_block",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:mountain_realm_block",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:shaday_block",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:celestial_coilvine_block",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:sediment_lord_block",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:magicka_scale_block",
+      "required": false
+    }
+  ]
+}

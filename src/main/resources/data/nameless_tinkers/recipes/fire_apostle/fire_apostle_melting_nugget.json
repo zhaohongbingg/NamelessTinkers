@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "nameless_tinkers:fire_apostle_nugget"
+  },
+  "result": {
+    "amount": 10,
+    "fluid": "nameless_tinkers:molten_fire_apostle"
+  },
+  "temperature": 1550,
+  "time": 22,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

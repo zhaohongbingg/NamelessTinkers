@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "nameless_tinkers:fire_apostle_ingot"
+  },
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_fire_apostle"
+  },
+  "temperature": 1550,
+  "time": 72
+}

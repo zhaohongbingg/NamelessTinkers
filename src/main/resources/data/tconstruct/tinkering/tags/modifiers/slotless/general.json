@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "nameless_tinkers:chain_bind",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:noble_upgrade",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:magicka_scale_upgrade",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:bright_land_beast_horn",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:bright_land_heart",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:scroll_cast",
+      "required": false
+    }
+  ]
+}

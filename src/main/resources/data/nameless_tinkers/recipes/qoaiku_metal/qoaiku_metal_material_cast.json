@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_qoaiku_metal"
+  },
+  "output": "nameless_tinkers:qoaiku_metal",
+  "temperature": 1300
+}

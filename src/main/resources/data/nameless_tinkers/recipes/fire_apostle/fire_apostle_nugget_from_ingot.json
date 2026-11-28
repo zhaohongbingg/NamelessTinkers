@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "nameless_tinkers:fire_apostle_nugget",
+  "ingredients": [
+    {
+      "item": "nameless_tinkers:fire_apostle_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "nameless_tinkers:fire_apostle_nugget"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

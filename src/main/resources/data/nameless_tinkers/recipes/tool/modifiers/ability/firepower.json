@@ -1,0 +1,17 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "jerotesvillage:firepower_pourer_crossbow"
+    }
+  ],
+  "level": 1,
+  "slots": {
+    "abilities": 1
+  },
+  "result": "nameless_tinkers:firepower",
+  "tools": {
+    "tag": "tconstruct:modifiable/ranged"
+  }
+}

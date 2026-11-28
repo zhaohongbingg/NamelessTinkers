@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "jerotesvillage:fire_apostle_boots"
+  },
+  "result": {
+    "amount": 360,
+    "fluid": "nameless_tinkers:molten_fire_apostle"
+  },
+  "temperature": 1550,
+  "time": 288
+}

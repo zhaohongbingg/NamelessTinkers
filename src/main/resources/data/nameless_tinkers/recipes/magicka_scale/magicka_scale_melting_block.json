@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "nameless_tinkers:magicka_scale_block"
+  },
+  "result": {
+    "amount": 810,
+    "fluid": "nameless_tinkers:molten_magicka_scale"
+  },
+  "temperature": 1500,
+  "time": 194,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "nameless_tinkers:void_thorn",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:obsidian_heart",
+      "required": false
+    }
+  ]
+}

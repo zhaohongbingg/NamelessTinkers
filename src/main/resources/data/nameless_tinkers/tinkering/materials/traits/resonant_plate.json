@@ -1,0 +1,23 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:bell_ward"
+      }
+    ],
+    "tconstruct:melee_harvest": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:echo_slam"
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:echo_slam",
+        "level": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "nameless_tinkers:mountain_realm_block"
+  },
+  "result": {
+    "amount": 810,
+    "fluid": "nameless_tinkers:molten_mountain_realm"
+  },
+  "temperature": 1500,
+  "time": 194,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

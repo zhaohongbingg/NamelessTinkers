@@ -1,0 +1,10 @@
+{
+  "condition": {
+    "modid": "lilac_boss",
+    "type": "forge:mod_loaded"
+  },
+  "craftable": false,
+  "tier": 5,
+  "sortOrder": 30,
+  "hidden": false
+}

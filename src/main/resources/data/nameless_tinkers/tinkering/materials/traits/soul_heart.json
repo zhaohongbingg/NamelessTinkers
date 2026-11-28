@@ -1,0 +1,23 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:soul_heart"
+      }
+    ],
+    "tconstruct:melee_harvest": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:soul_heart"
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:soul_heart",
+        "level": 1
+      }
+    ]
+  }
+}

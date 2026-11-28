@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "nameless_tinkers:chainsaw",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:bitter_cold_hammer",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:klaroro",
+      "required": false
+    }
+  ]
+}

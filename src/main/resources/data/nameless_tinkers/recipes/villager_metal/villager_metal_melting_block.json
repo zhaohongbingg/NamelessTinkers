@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/villager_metal"
+  },
+  "result": {
+    "amount": 810,
+    "fluid": "nameless_tinkers:molten_villager_metal"
+  },
+  "temperature": 1200,
+  "time": 648
+}

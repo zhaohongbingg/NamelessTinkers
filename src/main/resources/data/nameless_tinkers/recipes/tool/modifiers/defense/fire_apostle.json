@@ -1,0 +1,26 @@
+{
+  "type": "tconstruct:modifier",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ],
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "jerotesvillage:fire_apostle_chestplate"
+    }
+  ],
+  "level": {
+    "max": 1
+  },
+  "needed_per_level": 1,
+  "slots": {
+    "defense": 1
+  },
+  "result": "nameless_tinkers:fire_apostle",
+  "tools": {
+    "tag": "tconstruct:modifiable/armor"
+  }
+}

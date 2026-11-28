@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "nameless_tinkers:hag_eye",
+      "required": false
+    },
+    {
+      "id": "nameless_tinkers:purple_sand_hag_eye",
+      "required": false
+    }
+  ]
+}

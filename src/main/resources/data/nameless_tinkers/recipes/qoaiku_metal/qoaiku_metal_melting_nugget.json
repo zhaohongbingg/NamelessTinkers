@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/qoaiku_metal"
+  },
+  "result": {
+    "amount": 10,
+    "fluid": "nameless_tinkers:molten_qoaiku_metal"
+  },
+  "temperature": 1300,
+  "time": 8
+}

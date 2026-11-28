@@ -1,0 +1,23 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:melee_harvest": [
+      {
+        "name": "nameless_tinkers:sediment_lord_melee",
+        "level": 1
+      }
+    ],
+    "tconstruct:armor": [
+      {
+        "name": "nameless_tinkers:sediment_lord_armor",
+        "level": 1
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:sediment_lord_ranged",
+        "level": 1
+      }
+    ]
+  }
+}

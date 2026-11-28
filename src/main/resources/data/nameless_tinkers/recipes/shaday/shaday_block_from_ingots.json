@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nameless_tinkers:shaday_block",
+  "key": {
+    "#": {
+      "item": "nameless_tinkers:shaday_ingot"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "item": "nameless_tinkers:shaday_block"
+  },
+  "show_notification": true
+}

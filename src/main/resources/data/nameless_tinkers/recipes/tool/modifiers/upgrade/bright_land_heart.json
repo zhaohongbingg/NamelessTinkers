@@ -1,0 +1,14 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "jerotesvillage:bright_land_heart"
+    }
+  ],
+  "level": 1,
+  "result": "nameless_tinkers:bright_land_heart",
+  "tools": {
+    "tag": "tconstruct:modifiable/armor"
+  }
+}

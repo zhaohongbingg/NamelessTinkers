@@ -1,0 +1,12 @@
+{
+  "type": "nameless_tinkers:entity_extra_drop",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "jerotesvillage:entities/celestial_coilvine"
+    }
+  ],
+  "drop_item": "nameless_tinkers:celestial_coilvine_ingot",
+  "min": 3,
+  "max": 8
+}

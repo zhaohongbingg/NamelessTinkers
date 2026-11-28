@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "nameless_tinkers:ancient_second_rounder_ingot"
+  },
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_ancient_second_rounder"
+  },
+  "temperature": 1450,
+  "time": 72
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "jerotesvillage:fire_apostle_sword"
+  },
+  "result": {
+    "amount": 270,
+    "fluid": "nameless_tinkers:molten_fire_apostle"
+  },
+  "temperature": 1550,
+  "time": 216
+}

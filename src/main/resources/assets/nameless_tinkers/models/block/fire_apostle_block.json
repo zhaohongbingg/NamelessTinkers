@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "nameless_tinkers:block/fire_apostle_block"
+  }
+}

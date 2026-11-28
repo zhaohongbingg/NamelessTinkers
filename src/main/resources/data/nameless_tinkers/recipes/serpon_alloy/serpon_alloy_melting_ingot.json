@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/serpon_alloy"
+  },
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_serpon_alloy"
+  },
+  "temperature": 1350,
+  "time": 72
+}

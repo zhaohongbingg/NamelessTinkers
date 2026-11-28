@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "nameless_tinkers:refine_meror",
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_refine_meror"
+  },
+  "temperature": 1500
+}

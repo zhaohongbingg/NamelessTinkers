@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "jerotesvillage:sediment_lord_robe_pieces"
+  },
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_sediment_lord"
+  },
+  "temperature": 1480,
+  "time": 72,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

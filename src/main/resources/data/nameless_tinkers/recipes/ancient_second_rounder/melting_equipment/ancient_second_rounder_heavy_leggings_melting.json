@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "jerotesvillage:ancient_second_rounder_heavy_leggings"
+  },
+  "result": {
+    "amount": 630,
+    "fluid": "nameless_tinkers:molten_ancient_second_rounder"
+  },
+  "temperature": 1450,
+  "time": 504,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

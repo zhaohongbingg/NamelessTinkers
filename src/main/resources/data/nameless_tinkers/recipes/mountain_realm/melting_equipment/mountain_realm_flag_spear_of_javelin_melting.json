@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "jerotesvillage:mountain_realm_flag_spear_of_javelin"
+  },
+  "result": {
+    "amount": 270,
+    "fluid": "nameless_tinkers:molten_mountain_realm"
+  },
+  "temperature": 1500,
+  "time": 216
+}

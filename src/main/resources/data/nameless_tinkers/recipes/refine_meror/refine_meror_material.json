@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "forge:ingots/refine_meror_metal"
+  },
+  "material": "nameless_tinkers:refine_meror",
+  "needed": 1,
+  "value": 1
+}

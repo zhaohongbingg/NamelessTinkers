@@ -1,0 +1,179 @@
+buildscript {
+    repositories {
+        maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
+        mavenCentral()
+        maven { url = 'https://maven.minecraftforge.net' }
+    }
+    dependencies {
+        classpath group: 'net.minecraftforge.gradle', name: 'ForgeGradle', version: '6.0.21+', changing: true
+    }
+}
+
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'java-library'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.parchmentmc.librarian.forgegradle' version '1.+'
+}
+
+group = mod_group_id
+version = mod_version
+
+base {
+    archivesName = mod_id
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+}
+
+minecraft {
+    mappings channel: 'parchment', version: '2023.09.03-1.20.1'
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            // 依赖模组（Jerotes / Curios / GeckoLib 等）的 mixin refmap 里是 SRG 名（m_xxxxx_），
+            // 而开发环境的 Minecraft 类用的是 official/parchment 名（startAttack）。
+            // 不把 refmap 反重映射回开发名，@Inject 就会报
+            // "could not find any targets matching 'Lnet/minecraft/client/Minecraft;m_202354_()Z'"。
+            // 这两个属性让 Mixin 用 createSrgToMcp 生成的 srg->named 映射表重写 refmap。
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            args '--mixin.config', 'nameless_tinkers.mixins.json'
+
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            jvmArg '-XX:-OmitStackTraceInFastThrow'
+        }
+
+        server {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--nogui'
+        }
+
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        data {
+            workingDirectory project.file('run-data')
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+tasks.withType(Copy).configureEach {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+repositories {
+    mavenLocal()
+    maven {
+        name 'offlineMirror'
+        url "$projectDir/maven-repo"
+        content {
+            includeGroup "curse.maven"
+            includeGroup "software.bernie.geckolib"
+        }
+    }
+    maven {
+        name 'DVS1 Maven FS'
+        url 'https://dvs1.progwml6.com/files/maven'
+    }
+    maven {
+        url "https://maven.tterrag.com/"
+    }
+    maven {
+        name 'cursemaven'
+        url "https://cfa2.cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    implementation fg.deobf("slimeknights.mantle:Mantle:1.20.1-1.11.79")
+    implementation fg.deobf("slimeknights.tconstruct:TConstruct:1.20.1-3.10.2.92")
+    implementation fg.deobf("curse.maven:jei-238222:6075247")
+    implementation fg.deobf(jarJar(group: 'com.tterrag.registrate', name: 'Registrate', version: '[MC1.20-1.3.11]'))
+    implementation fg.deobf("curse.maven:tconjei-974154:6260922")
+
+    // J村(Jerotes Village) 软联动
+    implementation fg.deobf("curse.maven:jerotes-village-1004844:8616193")
+    implementation fg.deobf("curse.maven:jerotes-warehouse-1249728:8621401")
+
+    // 迎战(Meet Your Fight) 软联动 + 前置 Curios
+    implementation fg.deobf("curse.maven:meetyourfight-409371:8955468")
+    implementation fg.deobf("curse.maven:curios-309927:6418456")
+
+    // 祸乱鬼魅(BOMD) 软联动 + 前置
+    implementation fg.deobf("curse.maven:bosses_of_mass_destruction-941573:5067728")
+    implementation fg.deobf("curse.maven:cerbons_api-955605:5050080")
+    implementation fg.deobf("curse.maven:cloth-config-348521:5729105")
+    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-1.20.1:4.8.4")
+
+    // 遗境守望(Relic Ward) 软联动
+    implementation fg.deobf("curse.maven:relicward-1694157:8871420")
+
+    // 天境基石生物重制(Aether Bedrock Mobs Reborn) + 天境巨龙 + 天境
+    implementation fg.deobf("curse.maven:aether-bedrock-mobs-reborn-1739137:9322377")
+    implementation fg.deobf("curse.maven:aether-dragon-1740349:9306964")
+    implementation fg.deobf("curse.maven:aether-255308:6134920")
+
+    // 四季花月录(Four Seasons: Chronicle of Huayue) 软联动
+    implementation fg.deobf("curse.maven:lilac-boss-1613738:9747548")
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version   : minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version       : forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id              : mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors         : mod_authors, mod_description: mod_description,
+    ]
+
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                "Specification-Title"     : mod_id,
+                "Specification-Vendor"    : mod_authors,
+                "Specification-Version"   : "1",
+                "Implementation-Title"    : project.name,
+                "Implementation-Version"  : project.jar.archiveVersion,
+                "Implementation-Vendor"   : mod_authors,
+                "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
+                "MixinConfigs"            : "nameless_tinkers.mixins.json"
+        ])
+    }
+
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

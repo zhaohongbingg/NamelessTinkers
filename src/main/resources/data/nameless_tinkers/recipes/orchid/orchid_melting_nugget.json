@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "lilac_boss"
+    }
+  ],
+  "ingredient": {
+    "item": "lilac_boss:orchid_nugget"
+  },
+  "result": {
+    "amount": 10,
+    "fluid": "nameless_tinkers:molten_orchid"
+  },
+  "temperature": 1300,
+  "time": 22
+}

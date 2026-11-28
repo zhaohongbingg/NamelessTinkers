@@ -1,0 +1,22 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "nameless_tinkers:ancient_second_rounder"
+    }
+  ],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "name": "nameless_tinkers:ancient_second_rounder_armor",
+        "level": 1
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:ancient_second_rounder",
+        "level": 1
+      }
+    ]
+  }
+}

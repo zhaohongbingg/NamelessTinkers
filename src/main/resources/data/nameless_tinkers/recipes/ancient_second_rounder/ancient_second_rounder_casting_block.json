@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:casting_basin",
+  "cooling_time": 194,
+  "fluid": {
+    "amount": 810,
+    "fluid": "nameless_tinkers:molten_ancient_second_rounder"
+  },
+  "result": "nameless_tinkers:ancient_second_rounder_block",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

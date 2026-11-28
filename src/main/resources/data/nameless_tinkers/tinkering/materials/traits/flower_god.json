@@ -1,0 +1,23 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:melee_harvest": [
+      {
+        "name": "nameless_tinkers:flower_god_melee",
+        "level": 1
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:flower_god_ranged",
+        "level": 1
+      }
+    ],
+    "tconstruct:armor": [
+      {
+        "name": "nameless_tinkers:flower_god_armor",
+        "level": 1
+      }
+    ]
+  }
+}

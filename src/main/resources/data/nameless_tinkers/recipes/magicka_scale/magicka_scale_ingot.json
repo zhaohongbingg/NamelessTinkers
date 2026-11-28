@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "bSb",
+    "dcd"
+  ],
+  "key": {
+    "a": {
+      "item": "jerotesvillage:lightning_worm_chitin"
+    },
+    "b": {
+      "item": "jerotesvillage:frost_yeti_hair"
+    },
+    "c": {
+      "item": "jerotesvillage:fire_secretor_adhesive"
+    },
+    "d": {
+      "item": "jerotesvillage:marine_reptiles_fine_scale"
+    },
+    "S": {
+      "item": "jerotesvillage:scaly_bear_scale"
+    }
+  },
+  "result": {
+    "item": "nameless_tinkers:magicka_scale_ingot"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_mountain_realm"
+  },
+  "output": "nameless_tinkers:mountain_realm",
+  "temperature": 1500
+}

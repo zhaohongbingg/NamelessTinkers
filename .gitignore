@@ -1,0 +1,29 @@
+# Gradle & build outputs
+.gradle/
+build/
+out/
+
+# Forge run / datagen / logs
+run/
+run-data/
+logs/
+*.log
+src/generated/resources/.cache/
+
+# Local offline mod dependency mirror (third-party JARs)
+maven-repo/
+
+# IDE & local tooling
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+.mcdev/
+
+# OS generated files
+.DS_Store
+Thumbs.db

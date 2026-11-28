@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "nameless_tinkers:shaday_nugget"
+  },
+  "result": {
+    "amount": 10,
+    "fluid": "nameless_tinkers:molten_shaday"
+  },
+  "temperature": 1500,
+  "time": 22
+}

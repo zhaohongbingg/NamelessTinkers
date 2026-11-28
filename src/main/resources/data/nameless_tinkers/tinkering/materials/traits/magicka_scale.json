@@ -1,0 +1,16 @@
+{
+  "default": [
+    {
+      "name": "nameless_tinkers:scaly_bear_scale",
+      "level": 1
+    }
+  ],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "name": "nameless_tinkers:scaly_bear_scale_armor",
+        "level": 1
+      }
+    ]
+  }
+}

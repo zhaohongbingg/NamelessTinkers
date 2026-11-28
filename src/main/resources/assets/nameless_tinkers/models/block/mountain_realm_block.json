@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "nameless_tinkers:block/mountain_realm_block"
+  }
+}

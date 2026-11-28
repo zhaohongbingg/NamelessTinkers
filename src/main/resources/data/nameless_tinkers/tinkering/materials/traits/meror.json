@@ -1,0 +1,17 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "name": "nameless_tinkers:meror_resistance",
+        "level": 1
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:meror_bolt",
+        "level": 1
+      }
+    ]
+  }
+}

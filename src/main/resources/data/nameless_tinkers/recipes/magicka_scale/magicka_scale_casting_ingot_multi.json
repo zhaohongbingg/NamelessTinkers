@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "tag": "tconstruct:casts/multi_use/ingot"
+  },
+  "cooling_time": 72,
+  "fluid": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_magicka_scale"
+  },
+  "result": "nameless_tinkers:magicka_scale_ingot",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material_melting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "lilac_boss"
+    }
+  ],
+  "input": "nameless_tinkers:flower",
+  "result": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_flower"
+  },
+  "temperature": 1400
+}

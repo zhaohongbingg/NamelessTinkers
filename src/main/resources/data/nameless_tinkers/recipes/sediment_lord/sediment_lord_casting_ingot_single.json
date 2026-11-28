@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "tag": "tconstruct:casts/single_use/ingot"
+  },
+  "cast_consumed": true,
+  "cooling_time": 72,
+  "fluid": {
+    "amount": 90,
+    "fluid": "nameless_tinkers:molten_sediment_lord"
+  },
+  "result": "nameless_tinkers:sediment_lord_ingot",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jerotesvillage"
+    }
+  ]
+}

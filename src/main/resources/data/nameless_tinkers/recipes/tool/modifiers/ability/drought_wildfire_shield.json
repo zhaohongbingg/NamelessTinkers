@@ -1,0 +1,17 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "jerotesvillage:drought_wildfire_shield"
+    }
+  ],
+  "level": 1,
+  "slots": {
+    "abilities": 1
+  },
+  "result": "nameless_tinkers:drought_wildfire_shield",
+  "tools": {
+    "tag": "tconstruct:modifiable/melee"
+  }
+}

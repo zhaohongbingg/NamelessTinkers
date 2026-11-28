@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:material",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "lilac_boss"
+    }
+  ],
+  "ingredient": {
+    "item": "lilac_boss:flower_ingot"
+  },
+  "material": "nameless_tinkers:flower",
+  "needed": 1,
+  "value": 1
+}

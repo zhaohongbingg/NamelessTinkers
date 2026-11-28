@@ -1,0 +1,23 @@
+{
+  "default": [],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:giant_monster_hair_armor"
+      }
+    ],
+    "tconstruct:melee_harvest": [
+      {
+        "level": 1,
+        "name": "nameless_tinkers:giant_monster_hair_melee"
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "nameless_tinkers:giant_monster_hair_melee",
+        "level": 1
+      }
+    ]
+  }
+}

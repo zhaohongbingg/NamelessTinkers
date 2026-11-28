@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nameless_tinkers:shaday_ingot",
+  "key": {
+    "#": {
+      "item": "nameless_tinkers:shaday_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "item": "nameless_tinkers:shaday_ingot"
+  },
+  "show_notification": true
+}
